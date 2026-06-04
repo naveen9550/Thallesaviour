@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thallesaviour - Blood Donation Ecosystem</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div id="app">
+        <!-- Role Selection Screen -->
+        <div id="roleSelectionScreen" class="screen active">
+            <div class="container">
+                <div class="logo-section">
+                    <h1 class="app-title">Thallesaviour</h1>
+                    <p class="subtitle">Blood Donation Ecosystem</p>
+                </div>
+                
+                <div class="role-selection">
+                    <h2>Select Your Role</h2>
+                    <div class="role-cards">
+                        <div class="role-card" data-role="donor">
+                            <div class="role-icon">🩸</div>
+                            <h3>Donor</h3>
+                            <p>Register as a blood donor</p>
+                        </div>
+                        
+                        <div class="role-card" data-role="patient">
+                            <div class="role-icon">🏥</div>
+                            <h3>Patient/Requester</h3>
+                            <p>Request blood products</p>
+                        </div>
+                        
+                        <div class="role-card" data-role="volunteer">
+                            <div class="role-icon">👥</div>
+                            <h3>Volunteer</h3>
+                            <p>Join as a volunteer</p>
+                        </div>
+                        
+                        <div class="role-card" data-role="ngo">
+                            <div class="role-icon">🏢</div>
+                            <h3>NGO/Partner Bank</h3>
+                            <p>Partner organization</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Login Screen (OTP) -->
+        <div id="loginScreen" class="screen">
+            <div class="container">
+                <div class="logo-section">
+                    <h1 class="app-title">Thallesaviour</h1>
+                </div>
+                
+                <div class="auth-form">
+                    <h2>Login with OTP</h2>
+                    
+                    <div id="phoneInputStep" class="auth-step">
+                        <label for="phoneInput">Enter Phone Number</label>
+                        <input type="tel" id="phoneInput" placeholder="+91 9876543210" maxlength="15">
+                        <button class="btn btn-primary" id="sendOtpBtn">Send OTP</button>
+                        <p class="back-link"><a href="#" onclick="app.showRoleSelection()">← Back to Roles</a></p>
+                    </div>
+                    
+                    <div id="otpInputStep" class="auth-step" style="display: none;">
+                        <label for="otpInput">Enter OTP</label>
+                        <input type="text" id="otpInput" placeholder="Enter 6-digit OTP" maxlength="6">
+                        <button class="btn btn-primary" id="verifyOtpBtn">Verify OTP</button>
+                        <p class="helper-text">Demo OTP: 123456</p>
+                        <p class="back-link"><a href="#" onclick="app.resetOtp()">← Change Number</a></p>
+                    </div>
+                    
+                    <div id="errorMessage" class="error-message"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Dashboard Screen -->
+        <div id="dashboardScreen" class="screen">
+            <div class="container">
+                <div class="dashboard-header">
+                    <h1>Dashboard</h1>
+                    <div class="user-profile">
+                        <span id="userPhone"></span>
+                        <button class="btn btn-logout" id="logoutBtn">Logout</button>
+                    </div>
+                </div>
+                
+                <div id="dashboardContent" class="dashboard-content">
+                    <!-- Forms will be rendered here -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/storage.js"></script>
+    <script src="js/modules/authModule.js"></script>
+    <script src="js/modules/donorModule.js"></script>
+    <script src="js/modules/patientModule.js"></script>
+    <script src="js/modules/volunteerModule.js"></script>
+    <script src="js/modules/ngoModule.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
