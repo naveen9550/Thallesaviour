@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Thallesaviour - Blood Donation Ecosystem Platform
 
 A fully-functional, scalable blood donation ecosystem platform built with vanilla HTML, CSS, and JavaScript. Complete OTP-based authentication and forms for Donors, Patients, Volunteers, and NGO Partners.
@@ -298,3 +299,6 @@ For issues or questions, refer to:
 **Version:** 1.0.0  
 **Last Updated:** June 4, 2026  
 **License:** MIT
+=======
+# Thallesaviour
+>>>>>>> 49a109bbff04c4e1d2e6cbbeff440531d9bdc11c
